@@ -1,0 +1,5 @@
+{
+  "name": "Smart Railway Ticket Booking Bot",
+  "description": "A smart railway ticket booking bot with a chat-based interface. It uses Gemini for natural language understanding to handle booking, cancellation, and status checks. It also includes an analytics dashboard to monitor booking data.",
+  "requestFramePermissions": []
+}
